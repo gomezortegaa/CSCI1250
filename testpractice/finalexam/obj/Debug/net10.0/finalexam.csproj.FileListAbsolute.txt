@@ -1,0 +1,15 @@
+c:\Users\AndyG\CSCI1250\testpractice\finalexam\bin\Debug\net10.0\finalexam.exe
+c:\Users\AndyG\CSCI1250\testpractice\finalexam\bin\Debug\net10.0\finalexam.deps.json
+c:\Users\AndyG\CSCI1250\testpractice\finalexam\bin\Debug\net10.0\finalexam.runtimeconfig.json
+c:\Users\AndyG\CSCI1250\testpractice\finalexam\bin\Debug\net10.0\finalexam.dll
+c:\Users\AndyG\CSCI1250\testpractice\finalexam\bin\Debug\net10.0\finalexam.pdb
+c:\Users\AndyG\CSCI1250\testpractice\finalexam\obj\Debug\net10.0\finalexam.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\AndyG\CSCI1250\testpractice\finalexam\obj\Debug\net10.0\finalexam.AssemblyInfoInputs.cache
+c:\Users\AndyG\CSCI1250\testpractice\finalexam\obj\Debug\net10.0\finalexam.AssemblyInfo.cs
+c:\Users\AndyG\CSCI1250\testpractice\finalexam\obj\Debug\net10.0\finalexam.csproj.CoreCompileInputs.cache
+c:\Users\AndyG\CSCI1250\testpractice\finalexam\obj\Debug\net10.0\finalexam.sourcelink.json
+c:\Users\AndyG\CSCI1250\testpractice\finalexam\obj\Debug\net10.0\finalexam.dll
+c:\Users\AndyG\CSCI1250\testpractice\finalexam\obj\Debug\net10.0\refint\finalexam.dll
+c:\Users\AndyG\CSCI1250\testpractice\finalexam\obj\Debug\net10.0\finalexam.pdb
+c:\Users\AndyG\CSCI1250\testpractice\finalexam\obj\Debug\net10.0\finalexam.genruntimeconfig.cache
+c:\Users\AndyG\CSCI1250\testpractice\finalexam\obj\Debug\net10.0\ref\finalexam.dll
