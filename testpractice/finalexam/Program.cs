@@ -1,4 +1,6 @@
-﻿static void Question1()
+﻿using System.Diagnostics.CodeAnalysis;
+
+static void Question1()
 {
     Console.WriteLine("Welcome to CSCI1250");
     Console.WriteLine("My motto is \'Practice makes progress\'");
@@ -41,11 +43,11 @@ static void Question4()
     Console.WriteLine("Second whole number: ");
     int secondWhole = Convert.ToInt32(Console.ReadLine());
 
-    Console.WriteLine("17 + 5 = " + firstWhole + secondWhole);
-    Console.WriteLine("17 - 5 = " + firstWhole + secondWhole);
-    Console.WriteLine("17 * 5 = " + firstWhole * secondWhole);
-    Console.WriteLine("17 / 5 = " + firstWhole / secondWhole);
-    Console.WriteLine("17 % 5 = " + firstWhole % secondWhole);
+    Console.WriteLine("17 + 5 = " + (firstWhole + secondWhole));
+    Console.WriteLine("17 - 5 = " + (firstWhole - secondWhole));
+    Console.WriteLine("17 * 5 = " + (firstWhole * secondWhole));
+    Console.WriteLine("17 / 5 = " + (firstWhole / secondWhole));
+    Console.WriteLine("17 % 5 = " + (firstWhole % secondWhole));
 
 }
 
@@ -119,5 +121,26 @@ static void Question8()
 
 static void Question9()
 {
-    
+    Console.WriteLine("Enter a positive whole number: ");
+    int positiveNum = Convert.ToInt32(Console.ReadLine());
+
+    int sum = 0;
+
+    for(int i = 0; i <= positiveNum; i++)
+    {
+        sum = sum + i;
+    }
+
+    Console.WriteLine("The sum of the numbers from 1 to " + positiveNum + " is " + sum);
 }
+
+
+Question1();
+Question2();
+Question3();
+Question4();
+Question5();
+Question6();
+Question7();
+Question8();
+Question9();

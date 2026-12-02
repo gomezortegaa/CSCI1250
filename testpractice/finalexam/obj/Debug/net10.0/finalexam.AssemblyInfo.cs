@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("finalexam")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+de068d3e65b542efd1380fa649ac98525f83be4f")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1191e3d719872d8784feb9cbb2520c4269a73e59")]
 [assembly: System.Reflection.AssemblyProductAttribute("finalexam")]
 [assembly: System.Reflection.AssemblyTitleAttribute("finalexam")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
